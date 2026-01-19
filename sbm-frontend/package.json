@@ -1,0 +1,8 @@
+{
+  "name": "sbm-frontend",
+  "version": "0.1.0"
+  ,
+  "scripts": {
+    "start": "node -e \"console.log('No start script defined for sbm-frontend. Install dependencies or update package.json to run your dev server.')\""
+  }
+}
